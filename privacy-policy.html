@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zásady ochrany soukromí – Školní Časopis</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f7f8fc;
+      color: #222;
+      line-height: 1.7;
+      font-size: 16px;
+    }
+    header {
+      background: #4D96FF;
+      color: white;
+      padding: 40px 20px 30px;
+      text-align: center;
+    }
+    header h1 { font-size: 2rem; margin-bottom: 8px; }
+    header p  { font-size: 1rem; opacity: 0.9; }
+    main {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px 60px;
+    }
+    section {
+      background: white;
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    h2 {
+      font-size: 1.2rem;
+      color: #4D96FF;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    p { margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 10px; }
+    ul li { margin-bottom: 6px; }
+    .updated {
+      text-align: center;
+      color: #888;
+      font-size: 0.9rem;
+      margin-top: 40px;
+    }
+    a { color: #4D96FF; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>📰 Školní Časopis</h1>
+  <p>Zásady ochrany soukromí</p>
+</header>
+
+<main>
+
+  <section>
+    <h2>📋 Úvod</h2>
+    <p>
+      Tyto zásady ochrany soukromí popisují, jak aplikace <strong>Školní Časopis</strong>
+      nakládá s osobními údaji uživatelů. Aplikace je určena žákům základní a střední školy
+      a jejich učitelům.
+    </p>
+    <p>
+      Používáním aplikace souhlasíte s těmito zásadami. Pokud jste mladší 13 let, musí s
+      používáním aplikace souhlasit váš rodič nebo zákonný zástupce.
+    </p>
+  </section>
+
+  <section>
+    <h2>👤 Jaké údaje shromažďujeme</h2>
+    <p>Aplikace shromažďuje pouze minimální množství údajů nutných pro její provoz:</p>
+    <ul>
+      <li><strong>Přezdívka</strong> – zvolená uživatelem při registraci (nemusí být skutečné jméno)</li>
+      <li><strong>Kód třídy</strong> – používá se k přihlášení žáků (přiděluje učitel)</li>
+      <li><strong>Role uživatele</strong> – čtenář, editor nebo administrátor</li>
+      <li><strong>Obsah článků a anket</strong> – vytvořený přímo uživatelem v aplikaci</li>
+      <li><strong>Profilový emoji avatar</strong> – zvolený uživatelem</li>
+    </ul>
+    <p>
+      Učitelé se přihlašují pomocí e-mailové adresy a hesla. E-mailová adresa je uložena
+      bezpečně v autentizační službě Supabase Auth a není sdílena s třetími stranami.
+    </p>
+  </section>
+
+  <section>
+    <h2>🚫 Co NESHROMAŽĎUJEME</h2>
+    <ul>
+      <li>Skutečná jména uživatelů (žáci používají pouze přezdívku)</li>
+      <li>Rodná čísla, adresy ani telefonní čísla</li>
+      <li>Polohu zařízení (GPS)</li>
+      <li>Kontakty ze zařízení</li>
+      <li>Data ze sociálních sítí</li>
+      <li>Reklamní identifikátory</li>
+      <li>Finanční informace</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>📷 Přístup k fotoaparátu a fotkám</h2>
+    <p>
+      Aplikace může požádat o přístup k fotogalerii zařízení výhradně za účelem
+      nahrání obrázků k článkům. Přístup je vyžadován pouze v okamžiku, kdy
+      uživatel sám zvolí nahrání obrázku. Fotografie nejsou sdíleny s třetími
+      stranami a jsou ukládány pouze na serveru Supabase Storage.
+    </p>
+  </section>
+
+  <section>
+    <h2>🔔 Oznámení (push notifikace)</h2>
+    <p>
+      Aplikace může zasílat push notifikace o nových článcích a anketách.
+      Notifikace lze kdykoli vypnout v nastavení vašeho zařízení. Zasílání
+      notifikací vyžaduje váš výslovný souhlas.
+    </p>
+  </section>
+
+  <section>
+    <h2>☁️ Kde jsou data uložena</h2>
+    <p>
+      Veškerá data jsou uložena na serverech poskytovatele <strong>Supabase</strong>
+      (supabase.com), který splňuje standardy GDPR. Data jsou šifrována při přenosu
+      (HTTPS/TLS) i při uložení.
+    </p>
+    <p>
+      Supabase je provozován na infrastruktuře Amazon Web Services (AWS) v regionu
+      EU (Frankfurt), čímž jsou data fyzicky uložena na území Evropské unie.
+    </p>
+  </section>
+
+  <section>
+    <h2>🤝 Sdílení dat s třetími stranami</h2>
+    <p>
+      Data uživatelů <strong>nejsou prodávána ani sdílena</strong> s třetími stranami
+      za reklamními či komerčními účely. Data jsou zpřístupněna pouze:
+    </p>
+    <ul>
+      <li>Poskytovateli infrastruktury Supabase (technická nutnost pro provoz aplikace)</li>
+      <li>Učitelům a administrátorům v rámci téže školy (v rozsahu nezbytném pro správu)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>🧒 Ochrana dětí</h2>
+    <p>
+      Aplikace je navržena s ohledem na ochranu soukromí dětí. Žáci se přihlašují
+      anonymně pomocí kódu třídy a přezdívky – <strong>bez zadání skutečného jména,
+      e-mailu ani jiného osobního údaje</strong>.
+    </p>
+    <p>
+      Pokud zjistíme, že jsme neúmyslně shromáždili osobní údaje dítěte mladšího 13 let
+      bez souhlasu rodiče, tyto údaje neprodleně odstraníme.
+    </p>
+  </section>
+
+  <section>
+    <h2>🗑️ Práva uživatelů (GDPR)</h2>
+    <p>V souladu s GDPR máte právo:</p>
+    <ul>
+      <li><strong>Přístup</strong> – požádat o přehled uložených údajů</li>
+      <li><strong>Opravu</strong> – nechat opravit nepřesné údaje</li>
+      <li><strong>Výmaz</strong> – požádat o smazání svého účtu a dat</li>
+      <li><strong>Přenositelnost</strong> – obdržet svá data v strojově čitelném formátu</li>
+      <li><strong>Námitku</strong> – vznést námitku vůči zpracování</li>
+    </ul>
+    <p>Žádost o uplatnění práv zašlete na kontaktní e-mail správce aplikace.</p>
+  </section>
+
+  <section>
+    <h2>🔒 Zabezpečení</h2>
+    <p>
+      Pro ochranu dat používáme šifrovaný přenos (HTTPS), přístupová práva na
+      úrovni databázových řádků (Row Level Security) a bezpečné ukládání tokenů
+      na zařízení pomocí Expo Secure Store.
+    </p>
+  </section>
+
+  <section>
+    <h2>✏️ Změny zásad</h2>
+    <p>
+      Tyto zásady ochrany soukromí mohou být příležitostně aktualizovány.
+      O podstatných změnách budou uživatelé informováni prostřednictvím aplikace.
+      Doporučujeme tuto stránku pravidelně kontrolovat.
+    </p>
+  </section>
+
+  <section>
+    <h2>📬 Kontakt</h2>
+    <p>
+      Máte-li otázky týkající se těchto zásad nebo nakládání s vašimi daty,
+      kontaktujte správce aplikace prostřednictvím školy, která aplikaci provozuje.
+    </p>
+  </section>
+
+  <p class="updated">Poslední aktualizace: 3. března 2026</p>
+
+</main>
+
+</body>
+</html>
